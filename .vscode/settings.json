@@ -1,0 +1,9 @@
+{
+  "javascript.preferences.autoImportFileExcludePatterns": [
+    "**/node_modules/three/src/**"
+  ],
+  "typescript.preferences.autoImportFileExcludePatterns": [
+    "**/node_modules/three/src/**"
+  ]
+}
+
